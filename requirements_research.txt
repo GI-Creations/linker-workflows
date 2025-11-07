@@ -1,0 +1,63 @@
+# Academic Research Assistant Requirements
+
+# Core Agno Framework
+agno>=0.7.0
+
+# Vector Database
+lancedb>=0.8.0
+
+# OpenAI Integration
+openai>=1.0.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# HTTP Requests
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# PDF Processing
+PyMuPDF>=1.23.0
+
+# Academic Paper Processing
+arxiv>=1.4.0
+
+# Web Scraping (for paper metadata)
+beautifulsoup4>=4.12.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Text Processing
+nltk>=3.8.0
+spacy>=3.7.0
+
+# Citation Processing
+scholarly>=1.7.0
+
+# Progress Bars
+tqdm>=4.66.0
+
+# Logging
+rich>=13.0.0
+
+# Database (alternative to LanceDB)
+psycopg2-binary>=2.9.0
+pgvector>=0.2.0
+
+# Optional: Enhanced PDF Processing
+pdfplumber>=0.10.0
+
+# Optional: Advanced NLP
+transformers>=4.35.0
+sentence-transformers>=2.2.0
+
+# Optional: Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.17.0
+
+# Optional: Jupyter Support
+jupyter>=1.0.0
+ipywidgets>=8.1.0

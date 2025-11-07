@@ -1,0 +1,22 @@
+# GitHub Integration with LLM-Powered Documentation Search
+# Requirements
+
+# Core framework
+agno>=0.1.0
+
+# GitHub integration
+PyGithub>=2.1.1
+
+# AI/LLM
+openai>=1.0.0
+
+# Vector database
+qdrant-client>=1.7.0
+
+# Utilities
+python-dotenv>=1.0.0
+rich>=13.0.0
+
+# Optional: For PDF export
+# pdfkit>=1.0.0
+# markdown>=3.5.0

@@ -1,0 +1,23 @@
+Feature: AI-Powered Code Review
+
+Context: Our development team spends hours manually reviewing code. We want to automate this process.
+
+Goals:
+- Reduce review time by 70%
+- Improve code quality
+- Provide instant feedback
+
+Requirements:
+1. Automated code analysis
+2. Security vulnerability detection
+3. Performance optimization suggestions
+4. Integration with GitHub/GitLab
+5. Custom rule configuration
+
+Constraints:
+- Must support multiple programming languages
+- False positive rate < 5%
+- Integration with existing CI/CD
+
+2a1f4fd993ce809eb41be3bdb9e0253f
+#general

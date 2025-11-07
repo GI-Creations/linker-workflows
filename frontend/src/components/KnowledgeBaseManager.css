@@ -1,0 +1,259 @@
+.kb-manager {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.kb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.kb-header h2 {
+  font-size: 2.5rem;
+  color: #00d9ff;
+  margin: 0;
+  text-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+}
+
+.kb-header p {
+  margin: 0.5rem 0 0 0;
+  color: #8b92b8;
+  font-size: 1rem;
+}
+
+.kb-create-form {
+  background: #1a1f3a;
+  border: 2px solid #3d4581;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 3rem;
+}
+
+.kb-create-form h3 {
+  color: #00d9ff;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
+.form-group small {
+  display: block;
+  margin-top: 0.5rem;
+  color: #8b92b8;
+  font-size: 0.85rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.kb-list {
+  margin-bottom: 3rem;
+}
+
+.kb-list h3 {
+  color: #00d9ff;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.kb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.kb-card {
+  background: linear-gradient(135deg, #1a1f3a 0%, #2d3561 100%);
+  border: 2px solid #3d4581;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.kb-card:hover {
+  transform: translateY(-4px);
+  border-color: #00d9ff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4), 0 0 0 1px #00d9ff;
+}
+
+.kb-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.kb-icon {
+  font-size: 2.5rem;
+}
+
+.kb-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #8b92b8;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.status-dot.active {
+  background: #00ff88;
+  box-shadow: 0 0 8px rgba(0, 255, 136, 0.5);
+}
+
+.status-dot.inactive {
+  background: #666;
+}
+
+.kb-card-body h4 {
+  color: #e0e0e0;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.kb-card-body p {
+  color: #8b92b8;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.kb-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #3d4581;
+  font-size: 0.85rem;
+  color: #8b92b8;
+}
+
+.kb-card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #3d4581;
+}
+
+.btn-small {
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  flex: 1;
+}
+
+.kb-instructions {
+  background: #1a1f3a;
+  border: 2px solid #3d4581;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.kb-instructions h3 {
+  color: #00d9ff;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.instruction-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.instruction {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.instruction-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.instruction h4 {
+  color: #e0e0e0;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.instruction p {
+  color: #8b92b8;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.kb-supported-formats {
+  background: #1a1f3a;
+  border: 2px solid #3d4581;
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.kb-supported-formats h3 {
+  color: #00d9ff;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.format-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.format-tag {
+  background: #2d3561;
+  border: 1px solid #3d4581;
+  color: #00d9ff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .kb-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .kb-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .instruction-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,96 @@
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+agno.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+nul
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Audio files (large)
+*.wav
+*.mp3
+*.m4a
+podcast_audio/
+
+# Documents (generated reports)
+financial_analysis_*.md
+investment_analysis_*.md
+enhanced_screening_results_*.md
+SECTOR_REPORT_*.md
+
+# Papers directory (potentially large)
+papers/
+financial_documents/
+pitch_decks/
+resumes/
+reports/
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+build/
+dist/
+.next/
+out/
+
+# Cache
+.cache/
+.parcel-cache/
